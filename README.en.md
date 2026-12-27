@@ -22,6 +22,7 @@ Your services and settings stay on your Mac. Some tools rely on outside services
 
 - **Speed Test:** the server you choose: Cloudflare by default, a public LibreSpeed server (Sharktech, Clouvider, Turris, GARR) or your own.
 - **Internet Quality:** Apple's servers, using the tool built into macOS.
+- **Racks:** GitHub, to download the photo of devices picked from the brand catalog. You can turn it off for each device.
 - **Installations (optional):** Homebrew and GitHub.
 - **Ping, Route, DNS and Ports:** the addresses you test.
 - **Domain, and Full Audit with a domain:** Cert Spotter or crt.sh, which also receive the domain name you look up.
