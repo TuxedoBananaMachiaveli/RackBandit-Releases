@@ -1,5 +1,7 @@
 <img src="icone.png" width="128" alt="Icône de Rack Bandit : un raton laveur masqué">
 
+**Français** · [English](README.en.md)
+
 # Rack Bandit pour Mac
 
 Le tableau de bord de vos services et une boîte à outils réseau, pour les gens qui ont un homelab.
