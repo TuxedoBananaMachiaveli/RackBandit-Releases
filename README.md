@@ -20,7 +20,7 @@ L'app est signée et contrôlée par Apple (notarisation). Elle est en préversi
 
 Vos services et vos réglages restent sur votre Mac. Certains outils font appel à des services extérieurs, qui voient alors votre adresse IP publique :
 
-- **Speedtest :** les serveurs de Cloudflare.
+- **Speedtest :** le serveur que vous choisissez : Cloudflare par défaut, un serveur public LibreSpeed (Sharktech, Clouvider, Turris, GARR) ou le vôtre.
 - **Qualité Internet :** les serveurs d'Apple, avec l'outil intégré à macOS.
 - **Installations (facultatif) :** Homebrew et GitHub.
 - **Ping, itinéraire, DNS et ports :** les adresses que vous testez.

@@ -20,7 +20,7 @@ The app is signed and notarized by Apple. This is a pre-release: export a backup
 
 Your services and settings stay on your Mac. Some tools rely on outside services, which can then see your public IP address:
 
-- **Speed Test:** Cloudflare's servers.
+- **Speed Test:** the server you choose: Cloudflare by default, a public LibreSpeed server (Sharktech, Clouvider, Turris, GARR) or your own.
 - **Internet Quality:** Apple's servers, using the tool built into macOS.
 - **Installations (optional):** Homebrew and GitHub.
 - **Ping, Route, DNS and Ports:** the addresses you test.
