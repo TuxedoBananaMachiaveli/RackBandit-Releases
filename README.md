@@ -23,6 +23,8 @@ Vos services et vos réglages restent sur votre Mac. Certains outils font appel 
 - **Speedtest :** le serveur que vous choisissez : Cloudflare par défaut, un serveur public LibreSpeed (Sharktech, Clouvider, Turris, GARR) ou le vôtre.
 - **Qualité Internet :** les serveurs d'Apple, avec l'outil intégré à macOS.
 - **Baies :** GitHub, pour télécharger la photo des équipements choisis dans le catalogue de marques. Vous pouvez la désactiver pour chaque équipement.
+- **Mises à jour :** GitHub, une fois par jour, pour savoir si une nouvelle version existe. Vous pouvez couper cette recherche dans les Réglages.
+- **Équipe (facultatif) :** le serveur Rack Bandit de votre entreprise, et lui seul. Ce serveur n'est pas encore distribué au public.
 - **Installations (facultatif) :** Homebrew et GitHub.
 - **Ping, itinéraire, DNS et ports :** les adresses que vous testez.
 - **Domaine et audit complet avec un domaine :** Cert Spotter ou crt.sh, qui reçoivent aussi le nom de domaine cherché.
